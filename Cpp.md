@@ -14,7 +14,96 @@ Here's your content formatted for clarity and consistency:
 
 - **long**: Putting *long* in front of a data type will allow the variable to hold twice the amount of bytes.
 - **const**: Putting *const* in front of a data type will disallow the variable to be changed.
+In C++, the range of values for different data types is determined by the size of the data type and the system architecture (e.g., whether it is a 32-bit or 64-bit machine). The C++ standard defines minimum ranges for each data type, but the exact range can vary depending on the compiler and platform. Here's an overview of the typical ranges for common integer and floating-point types:
 
+---
+
+### Integer Types
+
+#### 1. `int`
+- **Size**: Typically 4 bytes (32 bits) on most systems.
+- **Range**:
+  - **Signed**: `-2,147,483,648` to `2,147,483,647`
+  - **Unsigned**: `0` to `4,294,967,295`
+
+#### 2. `short`
+- **Size**: Typically 2 bytes (16 bits).
+- **Range**:
+  - **Signed**: `-32,768` to `32,767`
+  - **Unsigned**: `0` to `65,535`
+
+#### 3. `long`
+- **Size**: Typically 4 bytes (32 bits) on 32-bit systems and 8 bytes (64 bits) on 64-bit systems.
+- **Range**:
+  - **Signed (32-bit)**: `-2,147,483,648` to `2,147,483,647`
+  - **Signed (64-bit)**: `-9,223,372,036,854,775,808` to `9,223,372,036,854,775,807`
+  - **Unsigned (32-bit)**: `0` to `4,294,967,295`
+  - **Unsigned (64-bit)**: `0` to `18,446,744,073,709,551,615`
+
+#### 4. `long long`
+- **Size**: 8 bytes (64 bits).
+- **Range**:
+  - **Signed**: `-9,223,372,036,854,775,808` to `9,223,372,036,854,775,807`
+  - **Unsigned**: `0` to `18,446,744,073,709,551,615`
+
+#### 5. `char`
+- **Size**: 1 byte (8 bits).
+- **Range**:
+  - **Signed**: `-128` to `127`
+  - **Unsigned**: `0` to `255`
+
+#### 6. `unsigned int`
+- **Size**: Typically 4 bytes (32 bits).
+- **Range**: `0` to `4,294,967,295`
+
+---
+
+### Floating-Point Types
+
+#### 1. `float`
+- **Size**: Typically 4 bytes (32 bits).
+- **Range** (on most platforms):
+  - **Approximate range**: `1.5 × 10^−45` to `3.4 × 10^38`
+  - **Precision**: About 7 decimal digits.
+  
+#### 2. `double`
+- **Size**: Typically 8 bytes (64 bits).
+- **Range** (on most platforms):
+  - **Approximate range**: `5.0 × 10^−324` to `1.7 × 10^308`
+  - **Precision**: About 15 decimal digits.
+
+#### 3. `long double`
+- **Size**: Varies (typically 8 bytes on many systems, but can be 12 or 16 bytes on others).
+- **Range** (on most platforms):
+  - **Approximate range**: Similar to `double`, but can offer higher precision.
+  - **Precision**: Often 18–19 decimal digits (varies with the platform).
+
+---
+
+### Summary Table
+
+| Data Type       | Size   | Signed Range                           | Unsigned Range                        | Precision (Floating-Point) |
+|-----------------|--------|----------------------------------------|---------------------------------------|----------------------------|
+| `char`          | 1 byte | -128 to 127                            | 0 to 255                              | N/A                        |
+| `short`         | 2 bytes| -32,768 to 32,767                      | 0 to 65,535                           | N/A                        |
+| `int`           | 4 bytes| -2,147,483,648 to 2,147,483,647        | 0 to 4,294,967,295                    | N/A                        |
+| `long`          | 4/8 bytes|  -2,147,483,648 to 2,147,483,647 (32-bit) | 0 to 4,294,967,295 (32-bit)          | N/A                        |
+| `long long`     | 8 bytes| -9,223,372,036,854,775,808 to 9,223,372,036,854,775,807 | 0 to 18,446,744,073,709,551,615 | N/A                        |
+| `float`         | 4 bytes| N/A                                    | N/A                                   | ~7 decimal digits         |
+| `double`        | 8 bytes| N/A                                    | N/A                                   | ~15 decimal digits        |
+| `long double`   | 8-16 bytes| N/A                                 | N/A                                   | ~18–19 decimal digits     |
+
+---
+
+### Notes on Floating-Point Precision
+
+- Floating-point numbers are approximations, and their precision may be limited to a specific number of significant digits.
+- `float` typically provides around 6–7 significant digits of precision, `double` around 15–16 digits, and `long double` (depending on the platform) can offer more precision, sometimes around 18–19 digits.
+- The ranges mentioned for `float`, `double`, and `long double` are based on the IEEE 754 standard, which is widely adopted across platforms.
+
+---
+
+These ranges should give you an idea of the limits for each type on most systems. However, note that for exact ranges, you should check your system's specific implementation (e.g., using the `limits` header for integral types or `numeric_limits` for floating types).
 ---
 
 ### Variables

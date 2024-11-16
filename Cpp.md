@@ -11,6 +11,7 @@ Here's your content formatted for clarity and consistency:
 - **float**: Decimal number
 - **double**: Longer decimal number
 
+
 - **long**: Putting *long* in front of a data type will allow the variable to hold twice the amount of bytes.
 - **const**: Putting *const* in front of a data type will disallow the variable to be changed.
 

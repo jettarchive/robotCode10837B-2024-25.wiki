@@ -36,4 +36,3 @@ VEX IQ is a comprehensive and flexible robotics platform that fosters learning a
 
 ---
 
-This format is concise, neutral in tone, and suitable for a wiki-style page, where readers are looking for a summary of the VEX IQ platform and its key features and uses. Let me know if you'd like to add more specific sections or details!
